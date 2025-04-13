@@ -1,5 +1,10 @@
 Welcome to the CS690-FinalProject wiki!
 
+### Scenario
+![image](https://github.com/user-attachments/assets/ae3560b2-33f5-49e3-8070-9fccbac3e5a6)
+
+
+
 ### Business Requirement
 we create a software that helps track energy usage with rates and weather data.
 
