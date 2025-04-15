@@ -6,13 +6,75 @@ Welcome to the CS690-FinalProject wiki!
 
 
 ### Business Requirement
-we create a software that helps track energy usage with rates and weather data.
+we develop an Energy Tracker and Advisor console application aimed at helping users monitor, analyze, and reduce energy consumption. The application will reduce energy consumption based on real data of the user.
 
-### Use Cases
-* UC1: Input Bill Data
-  * FR1: Input energy Cost 
-* UC2: get weather Data
-  * FR2: pull weather data 
-* UC2: compare temperature to energy
-  * FR2: display a table that shows usage for a date given. That includes the temperatures and energy usage.
+
+# Use Cases and Functional Requirements
+
+## **(UC1): Data Entry**
+**Description:** Users need to input energy consumption (kWh), cost ($), and the date for tracking purposes.
+
+- **FR1:** The system must allow users to input energy usage (kWh), cost ($), and date.
+- **FR2:** The system must validate user input for correctness, such as proper numerical format for kWh and cost, and a valid date format.
+
+---
+
+## **(UC2): Data Analysis**
+**Description:** Users need to view insights about their energy consumption trends and costs.
+
+- **FR3:** The system must calculate and display average daily and monthly energy usage.
+- **FR4:** The system must calculate and display total energy consumption and cost over a selected period.
+- **FR5:** The system must calculate and display cost per kWh based on user input.
+
+---
+
+## **(UC3): Goal Management**
+**Description:** Users can set energy consumption goals and track their progress.
+
+- **FR6:** The system must allow users to set energy consumption or cost reduction goals (e.g., decrease by 10% in a month).
+- **FR7:** The system must track progress and notify users if they are on target or exceeding their goals.
+
+---
+
+## **(UC4): Recommendations**
+**Description:** Users need tips to optimize energy usage and reduce costs.
+
+- **FR8:** The system must generate general energy-saving recommendations, such as:
+  - Switching to energy-efficient appliances.
+  - Turning off unused devices.
+  - Using smart plugs.
+- **FR9:** The system must customize recommendations based on user-entered data, if applicable.
+
+---
+
+## **(UC5): User-Friendly Console Menu**
+**Description:** Users need an easy-to-navigate menu interface to interact with the application.
+
+- **FR10:** The system must provide a menu-driven interface for tasks such as:
+  - Adding energy data.
+  - Viewing insights and reports.
+  - Setting/modifying goals.
+  - Accessing recommendations.
+- **FR11:** The menu must support shortcuts for quick navigation (e.g., pressing "1" for adding data).
+
+---
+
+## **(UC6): Data Storage**
+**Description:** Energy consumption data must be stored persistently for future analysis.
+
+- **FR12:** The system must store energy consumption data locally in a JSON file or database.
+- **FR13:** The system must retrieve stored data for analysis and reporting.
+
+---
+
+## **(UC7): Error Handling**
+**Description:** The system must ensure robust error handling to prevent invalid operations and data entry.
+
+- **FR14:** The system must validate user input and reject invalid entries with an appropriate error message.
+- **FR15:** The system must display user-friendly error messages for invalid operations (e.g., trying to analyze data with no entries).
+
+--- 
+# Non-functional Requirements
+## **Usability**
+- **NFR1:** The console interface must be simple and intuitive to use for non-technical users.
 
