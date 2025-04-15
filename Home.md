@@ -78,3 +78,8 @@ we develop an Energy Tracker and Advisor console application aimed at helping us
 ## **Usability**
 - **NFR1:** [The console interface must be simple and intuitive to use for non-technical users.](https://github.com/bgreazy/CS690-FinalProject/issues/16)
 
+--- 
+# Constraints
+- must use .NET version 8
+- must produce a console project as the user interface
+
