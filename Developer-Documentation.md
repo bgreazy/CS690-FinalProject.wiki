@@ -1,4 +1,4 @@
-# 🔧 Power Usage App Development Environment Setup
+#  Power Usage App Development Environment Setup
 
 This document outlines the steps required to replicate the development environment for the **Power Usage App**.
 
