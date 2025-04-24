@@ -11,7 +11,9 @@ Please select an option:
 2. View Insights
 3. Set Energy Goals
 4. View Recommendations
-5. Exit
+5. View Energy Goals
+6. Delete Energy goal
+7. Exit
 Enter your choice: _
 ```
 
